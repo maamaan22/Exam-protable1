@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    
+
+
+    <!-- Sign UP form -->
+
+    <div id="sinup">
+
+
+        <h1 id="h1" class="heading">Create your account</h1>
+        <form id="form" class="form-container" action="">
+            <input id="name" class="input" type="text" placeholder="Enter your Name"> <br>
+            <span class="error" id="span"></span>
+            <input id="password" class="input" type="password" placeholder="Create A password"> <br>
+            <p id="p1"></p>
+            <input id="confirm" class="input" type="password" placeholder="Confirm Your password"> <br>
+            <button id="btn" class="btn"> Sign Up</button>
+        </form>
+    </div>
+    <!-- login form -->
+    <div style="display: none;" id="Login">
+
+        <h1 class="heading">Log In Form</h1>
+        <form id="s_form" class="form-container" action="">
+            <input id="s_name" class="input" type="text" placeholder="Enter your username"> <br>
+            <p id="s_p1"></p>
+            <input id="s_password" class="input" type="password" placeholder="Enter Your password"> <br>
+            <button id="s_btn" class="btn"> Log in</button>
+        </form>
+    </div>
+
+
+
+    <!-- Exam portable -->
+    <div class="page-row centered">
+        <div style="display: none;" id="exam" class="exam-panel">
+
+            <h1 class="subheading">Welcome to exam prtable</h1>
+
+            <input id="num" class="input" type="number" placeholder="Enter number of subjects you take:"> <br>
+            <button id="submit" class="btn">Submit</button>
+
+        </div>
+    </div>
+
+    <!-- subjects -->
+    <div style="display: none;" id="resultDiv" class="centered">
+        <div class="result-container">
+
+            <h1 class="subheading">Enter marks of each subject to see your result</h1>
+
+            <div id="subjects"></div>
+            <button id="result" class="btn">Result</button>
+        </div>
+    </div>
+
+    <!-- Results -->
+    <div class="page-row">
+        <div style="display: none;" id="end">
+
+            <h1 class="result-heading">Your Examination Result</h1>
+
+            <div class="card">
+
+                <h1 id="output1" class="output"></h1> <br>
+                <h1 id="output2" class="output"></h1> <br>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
